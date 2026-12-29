@@ -6,6 +6,6 @@
 
 ## 알림
 
-클라우스 토이버(Klaus Teuber)의 보드게임 CATAN의 기본 규칙을 참고한 비공식 게임입니다. 영리 목적이 없는 개인 취미 프로젝트이며 CATAN GmbH와 관계가 없습니다. 권리자의 요청이 있으면 내립니다.
+개인이 제작한 1인용 보드게임입니다. 배경, 등장인물, 그래픽, 효과음은 이 게임을 위해 새로 제작했습니다. 등장인물은 모두 가상의 인물입니다. 생성 시 AI 도구를 사용했습니다.
 
 3D 렌더링 [three.js](https://threejs.org) (MIT), 서체 [Pretendard](https://github.com/orioncactus/pretendard) (SIL OFL 1.1)
